@@ -7,7 +7,7 @@ og-url: https://TitouanLeclercq.github.io
 location: Institut Mathématique de Marseille
 email: titouan.leclercq@univ-amu.fr
 clickable-email: true
-picture: img/profile.png
+picture: img/photo.png
 picture-round: false
 side-by-side: true
 disable-dark-mode: false
@@ -16,7 +16,6 @@ og-picture: https://basicpage.github.io/img/profile.png
 orcid: 0009-0008-4423-442X
 dblp: https://dblp.org/pid/441/7390
 scholar: https://scholar.google.com/citations?user=tQqPek8AAAAJ
-hal: https://hal.science/
 github:  https://github.com/Zellytog
 footer: >-
   Based on the
