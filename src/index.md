@@ -57,22 +57,11 @@ publications to put them in the nice following shape.
 ## Conference papers
 
 ``` json {.paper}
-  author :	"Leclercq, Titouan and Miquey, \'{E}tienne",
-  title :	"Oracles Just for Fan: A Robust Computational Interpretation of the Fan Theorem",
-  booktitle :	"41st Annual Symposium on Logic in Computer Science (LICS 2026)",
-  pages :	"63:1--63:27",
-  series :	"Leibniz International Proceedings in Informatics (LIPIcs)",
-  ISBN :	"978-3-95977-434-5",
-  ISSN :	"1868-8969",
-  year :	"2026",
-  volume :	"380",
-  editor :	"Faggian, Claudia and Katoen, Joost-Pieter",
-  publisher :	"Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik",
-  address :	"Dagstuhl, Germany",
-  URL : 	"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.LICS.2026.63",
-  URN :		"urn:nbn:de:0030-drops-268500",
-  doi :		"10.4230/LIPIcs.LICS.2026.63",
-  annote :	"Keywords: Constructive Mathematics, Reverse mathematics, Fan Theorem, Oracles, Realizability, Evidenced frames"
+"title": "Oracles Just for Fan: A Robust Computational Interpretation of the Fan Theorem",
+"authors": "Titouan Leclercq, Étienne Miquey",
+"venue": "41st Annual Symposium on Logic in Computer Science (LICS 2026)",
+"year": "2026",
+"url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.LICS.2026.63"
 ```
 
 ## Journal papers
@@ -82,17 +71,22 @@ publications to put them in the nice following shape.
 
 ``` json {.papers}
 {
-title:"A robust approach to the computational interpretation of the Fan Theorem",
-  author:"Leclercq, Titouan and Miquey, {\'E}tienne",
-  journal:"TYPES 2026",
-  year:"2026",
-  url:"https://types2026.cse.chalmers.se/slides/35.pdf"
-}
+  "title": "A robust approach to the computational interpretation of the Fan Theorem",
+  "authors": "Titouan Leclercq, Étienne Miquey",
+  "venue": "TYPES 2026",
+  "year": "2026",
+  "files": [
+    { "text": "Slides", "type": "slides", "src": "https://types2026.cse.chalmers.se/slides/35.pdf" }
+  ]
+},
 {
-  title:"Oracle modalities for higher dimensional types",
-  author:"Leclercq, Titouan and Swan, Andrew",
-  year:"2025",
-  url:"https://hott-uf.github.io/2025/slides/Leclercq.pdf"
+  "title": "Oracle modalities for higher dimensional types",
+  "authors": "Titouan Leclercq, Andrew Swan",
+  "venue": "HoTT/UF 2025",
+  "year": "2025",
+  "files": [
+    { "text": "Slides", "type": "slides", "src": "https://hott-uf.github.io/2025/slides/Leclercq.pdf" }
+  ]
 }
 ```
 
@@ -102,11 +96,13 @@ title:"A robust approach to the computational interpretation of the Fan Theorem"
 
 ## Other projects
 
-``` json {.papers}
-title : "Cours de logique",
-author : "Titouan Leclercq",
-year : "2026",
-src : "files/logique.pdf"
+``` json {.paper}
+"title": "Cours de logique",
+"authors": "Titouan Leclercq",
+"year": "2026",
+"files": [
+  { "text": "PDF", "type": "pdf", "src": "files/logique.pdf" }
+]
 ```
 
 # Education
