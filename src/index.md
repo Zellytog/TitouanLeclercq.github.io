@@ -24,30 +24,7 @@ footer: >-
   made to be easy to use! 🎓
 ---
 
-> [!NOTE]
-> This website is an example of what one can get with the `basicpage` template
-> designed for easy-to-create personal academic page.
-> You are only required to know a little bit of Markdown to get started!
-> Just follow the README of the
-> [Github repository](https://github.com/basicpage/basicpage.github.io).
-
-Here you would write a longer presentation of yourself and your research
-interest, or anything you want really.
-
-You have the power of Markdown, powered by Pandoc to let you do what you want.
-- Unordered lists.
-- *Italic*.
-- **Bold**.
-- Key display: <kbd>Ctrl</kbd> + <kbd>S</kbd>.
-- Sublists.
-  1. Ordered if one wants.
-  2. And so on…
-
-> [!TIP]
-> The way this page is structured is only a suggestion, and you are basically
-> free to customise everything however you want. For the more advanced
-> customisation you might need to now very basic CSS and/or HTML, but that's it
-> because we do not rely on any heavy machinery.
+Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille, et je m'intéresse avant tout à la logique et plus particulièrement à la réalisabilité. J'aime aussi tout ce qui tourne autour de la sémantique dénotationelle.
 
 # Publications
 
@@ -108,10 +85,13 @@ publications to put them in the nice following shape.
 # Education
 
 2025-2028 : Université Aix-Maseille, Doctorat en Mathématiques
+
 2023-2024 : Paris-Cité, Master Logique Mathématique et Fondements de l'Informatique (LMFI)
+
 2020-2025 : ÉNS de Lyon, Département Informatique, Diplôme de l'ÉNS
 
 # Teaching
 
 2026, printemps : Mathématiques pour Année de Mise à Niveau Scientifique
+
 2025, automne : Programmation avancée en Java (L2 informatique)
