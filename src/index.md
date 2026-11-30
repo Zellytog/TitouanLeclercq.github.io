@@ -1,28 +1,23 @@
 ---
-title: Basicpage template
-author: Your Name
-shortbio: Short bio
-description-meta: Short bio for meta-data
-og-url: https://basicpage.github.io
-location: Location, office
-email: noreply@noemail.com
-clickable-email: false
+title: Titouan Leclercq Website
+author: Titouan Leclercq
+shortbio: Doctorant à Aix-Marseille Université
+description-meta: Doctorant à Aix-Marseille Université
+og-url: https://TitouanLeclercq.github.io
+location: Institut Mathématique de Marseille
+email: titouan.leclercq@univ-amu.fr
+clickable-email: true
 picture: img/profile.png
 picture-round: false
 side-by-side: true
 disable-dark-mode: false
-pronouns: Pronouns
+pronouns: He/Him
 og-picture: https://basicpage.github.io/img/profile.png
-orcid: 0000-0000-0000-0000
-dblp: https://dblp.org/
-scholar: https://scholar.google.com/
+orcid: 0009-0008-4423-442X
+dblp: https://dblp.org/pid/441/7390
+scholar: https://scholar.google.com/citations?user=tQqPek8AAAAJ
 hal: https://hal.science/
-mastodon: https://lipn.info
-github: basicpage
-gitlab: gitlab
-bitbucket: bitbucket.com
-bluesky: https://bsky.app/
-linkedin: https://www.linkedin.com
+github:  https://github.com/Zellytog
 footer: >-
   Based on the
   [basicpage template](https://github.com/basicpage/basicpage.github.io),
@@ -62,135 +57,65 @@ publications to put them in the nice following shape.
 ## Conference papers
 
 ``` json {.paper}
-"title": "Towards automatic academic pages 2",
-"authors": "Templato Urnehm, U. N. Owen, Wan Morotter",
-"venue": "Principles of Awesomeness (PAW)",
-"year": "2024",
-"url": "https://basicpage.github.io"
-```
-
-``` json {.paper}
-"title": "Towards automatic academic pages",
-"authors": "Templato Urnehm, U. N. Owen",
-"awards": "Automatic Award",
-"venue": "Principles of Awesomeness (PAW)",
-"year": "2023",
-"url": "https://basicpage.github.io",
-"files": [
-  { "text": "Paper", "type": "pdf", "src": "foo.pdf" },
-  { "text": "Bibtex", "type": "bib", "src": "foo.bib" },
-  { "text": "Formalisation", "type": "code", "src": "foo.v" }
-]
+  author =	{Leclercq, Titouan and Miquey, \'{E}tienne},
+  title =	{{Oracles Just for Fan: A Robust Computational Interpretation of the Fan Theorem}},
+  booktitle =	{41st Annual Symposium on Logic in Computer Science (LICS 2026)},
+  pages =	{63:1--63:27},
+  series =	{Leibniz International Proceedings in Informatics (LIPIcs)},
+  ISBN =	{978-3-95977-434-5},
+  ISSN =	{1868-8969},
+  year =	{2026},
+  volume =	{380},
+  editor =	{Faggian, Claudia and Katoen, Joost-Pieter},
+  publisher =	{Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  address =	{Dagstuhl, Germany},
+  URL =		{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.LICS.2026.63},
+  URN =		{urn:nbn:de:0030-drops-268500},
+  doi =		{10.4230/LIPIcs.LICS.2026.63},
+  annote =	{Keywords: Constructive Mathematics, Reverse mathematics, Fan Theorem, Oracles, Realizability, Evidenced frames}
 ```
 
 ## Journal papers
 
-``` yaml {.paper}
-title: Yet another yaml parser 3
-authors: Templato Urnehm
-awards:
-  - Yet another "Yet another" award
-  - Never-ending Work Award
-venue: Proceedings of Nihilism
-year: 2029
-url: https://basicpage.github.io
-files:
-  - text: Paper
-    type: pdf
-    scr: foo.pdf
-  - text: Bibtex
-    type: bib
-    src: foo.bib
-```
-
-``` yaml {.papers}
-papers:
-  - title: Yet another yaml parser 2
-    authors: Templato Urnehm
-    venue: Proceedings of Nihilism
-    year: 2027
-    files:
-      - text: Paper
-        type: pdf
-        scr: foo.pdf
-      - text: Bibtex
-        type: bib
-        src: foo.bib
-  - title: Yet another yaml parser
-    authors: Templato Urnehm
-    awards: Yet another "Yet another" award
-    venue: Proceedings of Nihilism
-    year: 2025
-    files:
-      - text: Paper
-        type: pdf
-        scr: foo.pdf
-      - text: Bibtex
-        type: bib
-        src: foo.bib
-      - text: Some link
-        type: link
-        src: fake.link.xyz
-      - text: Repo
-        type: git
-        src: github.com
-```
-
-``` json {.paper}
-"title": "How to tame your wagon",
-"authors": "Templato Urnehm",
-"venue": "Journal of Automatic Rejection (JAR)",
-"year": "2022"
-```
-
-## Drafts
-
-``` json {.paper}
-"title": "TBD",
-"authors": "TBD",
-"awards": [
-  "Best Draft Award",
-  "Test-of-time Award for works which just never leave the draft stage"
-],
-"files": [
-  { "text": "🐱 video", "type": "video", "src": "foo.mov" },
-  { "text": "Poem", "type": "txt", "src": "foo.txt" },
-  { "text": "My picture", "type": "img", "src": "img/profile.png" },
-  { "text": "💣", "type": "zip", "src": "foo.zip" },
-  { "text": "Slides", "type": "slides", "src": "foo.key" },
-  { "text": "Some random file", "src": "foo.rand" }
-]
-```
 
 ## Talks
 
 ``` json {.papers}
 {
-  "title": "Talk 1",
-  "authors": "Templato Urnehm",
-  "venue": "My room"
-},
-{
-  "title": "Secret talk",
-  "authors": "Templato Urnehm",
-  "year": "1990"
-},
-{
-  "title": "Talk 3",
-  "authors": "Templato Urnehm",
-  "venue": "Don't remember…",
-  "year": "???"
+title={A robust approach to the computational interpretation of the Fan Theorem},
+  author={Leclercq, Titouan and Miquey, {\'E}tienne},
+  journal={TYPES 2026},
+  year={2026},
+  url={https://types2026.cse.chalmers.se/slides/35.pdf}
 }
+{
+  title={Oracle modalities for higher dimensional types},
+  author={Leclercq, Titouan and Swan, Andrew},
+  year={2025},
+  url={https://hott-uf.github.io/2025/slides/Leclercq.pdf}
+}
+```
+
+## Internships
+
+
+
+## Other projects
+
+``` json {.papers}
+title = "Cours de logique",
+author = "Titouan Leclercq",
+year = "2026",
+src = "files/logique.pdf"
 ```
 
 # Education
 
-Write whatever you want here.
+2025-2028 : Université Aix-Maseille, Doctorat en Mathématiques
+2023-2024 : Paris-Cité, Master Logique Mathématique et Fondements de l'Informatique (LMFI)
+2020-2025 : ÉNS de Lyon, Département Informatique, Diplôme de l'ÉNS
 
 # Teaching
 
-Write whatever you want here.
-
-# Community service
-
-Write whatever you want here.
+2026, printemps : Mathématiques pour Année de Mise à Niveau Scientifique
+2025, automne : Programmation avancée en Java (L2 informatique)
