@@ -74,7 +74,7 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/stage_M2.pdf" }
 ]
-}
+},
 {
 "title": "A formalization of the sign in Cubical Agda",
 "authors": "Titouan Leclercq",
@@ -82,7 +82,7 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/stage_M1.pdf" }
 ]
-}
+},
 {
 "title": "Équivalence de programmes CCS typés",
 "authors": "Titouan Leclercq",
