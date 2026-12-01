@@ -12,7 +12,7 @@ picture-round: false
 side-by-side: true
 disable-dark-mode: false
 pronouns: He/Him
-og-picture: https://basicpage.github.io/img/profile.png
+og-picture: img/photo.png
 orcid: 0009-0008-4423-442X
 dblp: https://dblp.org/pid/441/7390
 scholar: https://scholar.google.com/citations?user=tQqPek8AAAAJ
@@ -26,9 +26,6 @@ footer: >-
 Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille, et je m'intéresse avant tout à la logique et plus particulièrement à la réalisabilité. J'aime aussi tout ce qui tourne autour de la sémantique dénotationelle.
 
 # Publications
-
-This template provide JSON or Yaml parsers to handle data representing
-publications to put them in the nice following shape.
 
 ## Conference papers
 
@@ -69,6 +66,35 @@ publications to put them in the nice following shape.
 ## Internships
 
 
+``` json {.papers}
+{
+"title": "Vers une étude du contenu calculatoire des principes de choix",
+"authors": "Titouan Leclercq",
+"supervisor": "Étienne Miquey",
+"year": "2024",
+"files": [
+  { "text": "PDF", "type": "pdf", "src": "files/stage_M2.pdf" }
+]
+}
+{
+"title": "A formalization of the sign in Cubical Agda",
+"authors": "Titouan Leclercq",
+"supervisor": "Thierry Coquand",
+"year": "2023",
+"files": [
+  { "text": "PDF", "type": "pdf", "src": "files/stage_M1.pdf" }
+]
+}
+{
+"title": "Équivalence de programmes CCS typés",
+"authors": "Titouan Leclercq",
+"supervisor": "Enguerrand Prebet et Daniel Hirschkoff",
+"year": "2021",
+"files": [
+  { "text": "PDF", "type": "pdf", "src": "files/stage_L3.pdf" }
+]
+}
+```
 
 ## Other projects
 
