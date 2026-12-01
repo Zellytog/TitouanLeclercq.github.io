@@ -124,6 +124,6 @@ Hello and welcome to my website! I'm a PhD student in I2M, at Marseille. My main
 
 I'm quite good at minesweeper, as shown by those high scores:
 
-https://minesweeper.online/game/5615439865
+[Grille expert en 61s](https://minesweeper.online/game/5615439865)
 
-https://minesweeper.online/game/6876596953
+[Grille 2210 mines sur 100*100](https://minesweeper.online/game/6876596953)
