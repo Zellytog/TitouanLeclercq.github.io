@@ -23,7 +23,9 @@ footer: >-
   made to be easy to use! 🎓
 ---
 
-Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille, et je m'intéresse avant tout à la logique et plus particulièrement à la réalisabilité. J'aime aussi tout ce qui tourne autour de la sémantique dénotationelle.
+Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille, et je m'intéresse avant tout à la logique et plus particulièrement à la réalisabilité et aux mathématiques constructives. J'aime aussi tout ce qui tourne autour de la sémantique dénotationelle.
+
+Hello and welcome to my website! I'm a PhD student in I2M, at Marseille. My main scientific interests are in logic, specifically in realizability, constructive mathematics and proof theory. I also like denotational semantics.
 
 # Publications
 
@@ -117,3 +119,11 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 2026, printemps : Mathématiques pour Année de Mise à Niveau Scientifique
 
 2025, automne : Programmation avancée en Java (L2 informatique)
+
+# My true pride
+
+I'm quite good at minesweeper, as shown by those high scores:
+
+https://minesweeper.online/game/5615439865
+
+https://minesweeper.online/game/6876596953
