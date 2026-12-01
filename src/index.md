@@ -70,7 +70,6 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 {
 "title": "Vers une étude du contenu calculatoire des principes de choix",
 "authors": "Titouan Leclercq",
-"supervisor": "Étienne Miquey",
 "year": "2024",
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/stage_M2.pdf" }
@@ -79,7 +78,6 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 {
 "title": "A formalization of the sign in Cubical Agda",
 "authors": "Titouan Leclercq",
-"supervisor": "Thierry Coquand",
 "year": "2023",
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/stage_M1.pdf" }
@@ -88,7 +86,6 @@ Bonjour et bienvenue sur mon site ! Je suis un doctorant à l'I2M, à Marseille,
 {
 "title": "Équivalence de programmes CCS typés",
 "authors": "Titouan Leclercq",
-"supervisor": "Enguerrand Prebet et Daniel Hirschkoff",
 "year": "2021",
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/stage_L3.pdf" }
