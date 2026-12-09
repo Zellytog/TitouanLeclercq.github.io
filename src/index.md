@@ -97,13 +97,27 @@ Hello and welcome to my website! I'm a PhD student in I2M, at Marseille. My main
 
 ## Other projects
 
-``` json {.paper}
+``` json {.papers}
+{
 "title": "Cours de logique",
 "authors": "Titouan Leclercq",
+"venue": "Poly de cours de logique niveau M2 en français",
 "year": "2026",
 "files": [
   { "text": "PDF", "type": "pdf", "src": "files/logique.pdf" }
+  { "text": "Source", "type": "git", "src": "https://github.com/WernerMerian/logique"}
 ]
+}
+{
+"title": "System T",
+"authors": "Titouan Leclercq",
+"venue": "Formalization of an enriched version on Gödel's system T with a proof of strong normalization",
+"year": "2024",
+"files": [
+  { "text": "Code", "type": "git", "src": "https://github.com/Zellytog/System_T"}
+  { "text": "Documentation", "type": "pdf", "src": "files/doc_system_T.pdf"}
+]
+}
 ```
 
 # Education
@@ -124,6 +138,6 @@ Hello and welcome to my website! I'm a PhD student in I2M, at Marseille. My main
 
 I'm quite good at minesweeper, as shown by those high scores:
 
-[Grille expert en 61s](https://minesweeper.online/game/5615439865)
+[Expert grid under 60s](https://minesweeper.online/game/6917669235)
 
-[Grille 2210 mines sur 100*100](https://minesweeper.online/game/6876596953)
+[Grid 100*100 with 2210 mines](https://minesweeper.online/game/6876596953)
