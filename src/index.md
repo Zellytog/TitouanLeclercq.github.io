@@ -104,17 +104,17 @@ Hello and welcome to my website! I'm a PhD student in I2M, at Marseille. My main
 "venue": "Poly de cours de logique niveau M2 en français",
 "year": "2026",
 "files": [
-  { "text": "PDF", "type": "pdf", "src": "files/logique.pdf" }
+  { "text": "PDF", "type": "pdf", "src": "files/logique.pdf" },
   { "text": "Source", "type": "git", "src": "https://github.com/WernerMerian/logique"}
 ]
-}
+},
 {
 "title": "System T",
 "authors": "Titouan Leclercq",
-"venue": "Formalization of an enriched version on Gödel's system T with a proof of strong normalization",
+"venue": "Formalization of an enriched version of Gödel's system T with a proof of strong normalization",
 "year": "2024",
 "files": [
-  { "text": "Code", "type": "git", "src": "https://github.com/Zellytog/System_T"}
+  { "text": "Code", "type": "git", "src": "https://github.com/Zellytog/System_T"},
   { "text": "Documentation", "type": "pdf", "src": "files/doc_system_T.pdf"}
 ]
 }
